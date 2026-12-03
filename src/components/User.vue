@@ -19,8 +19,7 @@ defineProps(['name',"email"])
 
 <template>
     <div>
-
-        <img :src="email":alt="name"/>
-        <div>{{name}}</div>
+        <div>{{name}}</div>   
+        <div>{{email}}</div>
     </div>
 </template>

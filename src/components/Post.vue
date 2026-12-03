@@ -1,7 +1,5 @@
 <script setup lang="ts">
-defineProps(['title',"image"])
-
-
+defineProps(['title',"image","id"])
 </script>
 
 <style scoped>
@@ -19,8 +17,9 @@ defineProps(['title',"image"])
 
 <template>
     <div>
+   
+            <img :src="image" :alt="title"/>
+            <div>{{title}}</div>
 
-        <img :src="image":alt="titel"/>
-        <div>{{title}}</div>
     </div>
 </template>
